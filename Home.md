@@ -1,0 +1,9 @@
+### Monthly Meeting について
+OWND Projectでは月に一回、Monthly Meetingを開催し、開発の進捗や仕様の確認、ガバナンスに関する議論やウォレットやメッセージングに関する動向の紹介などを行っています。
+
+#### 開催概要
+* 開催日：[OWND ProjectのMatrixスペース](https://matrix.to/#/!EdKfOXCYPSFCXmxTqw:matrix.org?via=matrix.org) ので告知を行っています。
+* 参加資格：どなたでもご参加いただけます。
+
+#### 議事録
+* [2023-10-25](https://github.com/OWND-Project/contributing/wiki/2023-10-25-Meeting-Minutes)
