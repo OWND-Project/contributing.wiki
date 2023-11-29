@@ -7,6 +7,9 @@
   * OID4VCIのデモ（Android）
 
 #### ガバナンスWG
+  
+[20231129_ownd-project_governance.pdf](https://github.com/OWND-Project/contributing/files/13496280/20231129_ownd-project_governance.pdf)
+
   * 現状のトラストマネジメントについて
   * OWND ProjectのCode of Conduct（案）について
   * ホワイトペーパー目次案について
