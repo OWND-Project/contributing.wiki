@@ -1,5 +1,5 @@
 ### 開催概要
-* 日時 : 2024-02-28 17:00-18:30
+* 日時 : 2024-02-28 17:00-19:00
 * 場所 : https://us02web.zoom.us/j/85456652724?pwd=ZEJwY0ltem1GMlF4dGFzQk9YcVZlUT09
 
 #### 開発WG
