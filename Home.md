@@ -12,3 +12,4 @@ OWND Projectでは月に一回、Monthly Meetingを開催し、開発の進捗�
 * [2024-01-29](https://github.com/OWND-Project/contributing/wiki/2024-01-29-Meeting-Minutes)
 * [2024-02-28](https://github.com/OWND-Project/contributing/wiki/2024-02-28-Meeting-Minutes)
 * [2024-03-29](https://github.com/OWND-Project/contributing/wiki/2024-03-29-Meeting-Minutes)
+* [2024-04-24](https://github.com/OWND-Project/contributing/wiki/2024-04-24-Meeting-Minutes)
